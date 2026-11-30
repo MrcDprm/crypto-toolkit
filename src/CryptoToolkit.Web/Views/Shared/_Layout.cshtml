@@ -112,7 +112,7 @@
         <div class="container site-footer__inner">
             <p class="badge"><span class="badge__dot" aria-hidden="true"></span>@T["badge.local"]</p>
             <p class="muted small">@T["footer.note"]</p>
-            <p class="footer-meta">© @DateTime.UtcNow.Year Miraç Deprem</p>
+            <p class="footer-meta">© @DateTime.UtcNow.Year <a class="footer-author" href="https://www.miracdeprem.com" target="_blank" rel="noopener">Miraç Deprem</a></p>
         </div>
     </footer>
     @await RenderSectionAsync("Scripts", required: false)

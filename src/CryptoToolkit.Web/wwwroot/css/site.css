@@ -478,3 +478,15 @@ code, kbd, samp { font-family: var(--font-mono); font-size: .9em; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+a.footer-author {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a.footer-author:hover {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}
